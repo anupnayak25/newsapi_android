@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">news api</string>
+    <!-- Put your NewsAPI.org API key here -->
+    <string name="news_api_key">YOUR_NEWSAPI_KEY</string>
+</resources>
